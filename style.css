@@ -1,0 +1,16 @@
+:root{--bg:#0E0C0B;--ink:#E9E3D8;--sub:#8C857B;--warm:#F3C57E;--line:#2A2522;--paper:#ECE7DB}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.8;font-size:16px}
+main{max-width:680px;margin:0 auto;padding:36px 18px 56px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+header img{width:64px;height:64px;border-radius:15px;box-shadow:0 0 24px rgba(243,197,126,.15)}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:30px;margin:0;line-height:1.2;font-weight:500}
+h1 small{display:block;font-size:13px;color:var(--sub);letter-spacing:.12em;margin-top:6px}
+h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-weight:500;font-size:20px;margin:40px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:22px 0 4px}
+p,li{margin:6px 0}
+.lead{font-size:17px}
+a{color:var(--warm)}
+.gap{height:3px;background:linear-gradient(90deg,transparent 5%,var(--warm) 15%,var(--warm) 42%,#000 42%,#000 49%,var(--warm) 49%,var(--warm) 55%,#000 55%,#000 62%,var(--warm) 62%,var(--warm) 85%,transparent 95%);margin:28px 0;box-shadow:0 8px 30px rgba(243,197,126,.25)}
+.memo{background:var(--paper);color:#2A2826;font-family:"Hiragino Mincho ProN","Yu Mincho",serif;padding:22px 24px;line-height:2.1;transform:rotate(-1.2deg);box-shadow:0 10px 30px rgba(0,0,0,.6);max-width:360px;margin:24px auto;background-image:repeating-linear-gradient(transparent 0 32px,rgba(120,140,170,.2) 32px 33px)}
+.note{font-size:13px;color:var(--sub)}
